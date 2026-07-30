@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GadgetPulse | Smart Wearables & Electronics</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <a href="#" class="brand-title">Gadget<span>Pulse</span></a>
+        <nav class="nav-links">
+            <a href="#" class="nav-link">Store</a>
+            <a href="#" class="nav-link">Deals</a>
+            <a href="#" class="nav-link">Support</a>
+        </nav>
+        <button class="btn-primary" id="cart-btn"><i class="fa-solid fa-cart-shopping"></i> Cart (<span id="cart-count">0</span>)</button>
+    </header>
+
+    <main>
+        <section class="hero-section">
+            <div class="hero-badge"><i class="fa-solid fa-bolt"></i> Next-Gen Tech Hub</div>
+            <h1 class="hero-title">Discover Smart Gadgets & Wearables.</h1>
+            <p class="hero-desc">
+                Explore cutting-edge smartwatches, fitness bands, and modern tech accessories tailored for your digital lifestyle.
+            </p>
+        </section>
+
+        <section class="search-section">
+            <div class="search-box">
+                <i class="fa-solid fa-magnifying-glass search-icon"></i>
+                <input type="text" id="search-input" placeholder="Search gadgets (e.g. watch, band, smart...)" class="search-input">
+                <button id="search-btn" class="btn-primary">Search</button>
+            </div>
+        </section>
+
+        <div id="loading-spinner" class="spinner-container display-none">
+            <div class="spinner"></div>
+        </div>
+
+        <section class="products-section">
+            <div id="products-container" class="products-grid">
+                <!-- Products will be dynamically injected here -->
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-container">
+            <div>
+                <h3 class="footer-brand">Gadget<span>Pulse</span></h3>
+                <p class="footer-text">Your ultimate destination for futuristic technology and wearable gadgets.</p>
+            </div>
+            <div class="footer-links-group">
+                <h4>Quick Links</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms of Service</a>
+                <a href="#">Contact Support</a>
+            </div>
+            <div class="footer-social">
+                <h4>Connect</h4>
+                <div class="social-icons">
+                    <a href="#" class="social-icon"><i class="fa-brands fa-github"></i></a>
+                    <a href="#" class="social-icon"><i class="fa-brands fa-linkedin"></i></a>
+                    <a href="#" class="social-icon"><i class="fa-brands fa-twitter"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 GadgetPulse. Built for Web Lab Project.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
